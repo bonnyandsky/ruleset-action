@@ -3,22 +3,22 @@
     "rules": [
         {
             "domain_suffix": [
-                "springsunday.net",
-                "cinefiles.info",
-                "ipip.net",
-                "hhanclub.net",
-                "rousi.pro",
-                "pttime.org",
-                "sjtu.edu.cn",
-                "totheglory.im",
-                "pterclub.net",
-                "m-team.cc",
-                "hdhome.org",
                 "ptcafe.club",
+                "rousi.pro",
+                "m-team.cc",
+                "hhanclub.net",
                 "btshcool.club",
+                "pterclub.net",
+                "cinefiles.info",
                 "1panel.live",
+                "ipip.net",
+                "audiences.me",
+                "hdhome.org",
+                "pttime.org",
                 "ourbits.club",
-                "audiences.me"
+                "totheglory.im",
+                "springsunday.net",
+                "sjtu.edu.cn"
             ]
         }
     ]
