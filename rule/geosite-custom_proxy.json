@@ -8,18 +8,18 @@
         },
         {
             "domain_suffix": [
-                "metacubex.one",
-                "docker.com",
-                "mikrotik.com",
-                "wireguard.com",
-                "pixhost.to",
-                "proxmox.com",
-                "githubusercontent.com",
-                "truenasscale.com",
-                "wikipedia.org",
                 "v2ex.com",
+                "truenasscale.com",
+                "githubusercontent.com",
+                "wireguard.com",
                 "qichiyu.com",
                 "github.com",
+                "pixhost.to",
+                "proxmox.com",
+                "mikrotik.com",
+                "wikipedia.org",
+                "metacubex.one",
+                "docker.com",
                 "zh-wireguard.com"
             ]
         }
